@@ -1,5 +1,6 @@
 en:
   home: /
+  empty_topic: No posts in this category yet.
   title: Midnight Workshop
   banner: Midnight<br>Workshop
   description: "Anvil’s notes on e-commerce backends, automation, and AI."
@@ -16,6 +17,7 @@ en:
   credits: 'Made with ♥ and <a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a>'
 ja:
   home: /ja/
+  empty_topic: このカテゴリにはまだ記事がありません。
   title: アンビルの夜ふかし工房
   banner: アンビルの<br>夜ふかし工房
   description: ECのバックエンド開発や業務の自動化、AIの活用について、アンビルが書き留める技術メモ。
@@ -32,6 +34,7 @@ ja:
   credits: '<a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a> でこつこつ更新中 ♥'
 ko:
   home: /ko/
+  empty_topic: 아직 이 주제의 글이 없어요.
   title: 모루의 심야 작업실
   banner: 모루의<br>심야 작업실
   description: 모루가 커머스 백엔드를 개발하며 고민한 자동화와 AI 활용법을 기록합니다.

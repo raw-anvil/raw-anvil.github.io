@@ -1,0 +1,6 @@
+all: {en: All, ja: すべて, ko: 전체}
+backend: {en: Backend, ja: バックエンド, ko: 백엔드}
+commerce: {en: Commerce, ja: EC, ko: 커머스}
+automation: {en: Automation, ja: 自動化, ko: 자동화}
+ai: {en: AI, ja: AI, ko: AI}
+tools: {en: Dev Tools, ja: 開発ツール, ko: 개발 도구}
