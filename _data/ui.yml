@@ -21,8 +21,8 @@ ja:
   title: アンビルの夜ふかし工房
   banner: アンビルの<br>夜ふかし工房
   description: ECのバックエンド開発や業務の自動化、AIの活用について、アンビルが書き留める技術メモ。
-  posts: 記事一覧
-  about: 自己紹介
+  posts: Posts
+  about: About
   board: 開発メモ
   labels: [No., カテゴリ, タイトル, 投稿日]
   empty: ただいまコーヒーを淹れながら、最初の記事を準備中です。
@@ -30,16 +30,16 @@ ja:
   none: 条件に合う記事が見つかりませんでした。
   hint: 記事番号を入力して Enter キーで開く
   error: その番号の記事はありません。
-  city: 韓国・ソウル
-  credits: '<a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a> でこつこつ更新中 ♥'
+  city: Seoul, KR
+  credits: 'Made with ♥ and <a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a>'
 ko:
   home: /ko/
   empty_topic: 아직 이 주제의 글이 없어요.
   title: 모루의 심야 작업실
   banner: 모루의<br>심야 작업실
   description: 모루가 커머스 백엔드를 개발하며 고민한 자동화와 AI 활용법을 기록합니다.
-  posts: 글 목록
-  about: 자기소개
+  posts: Posts
+  about: About
   board: 개발 일지
   labels: [번호, 분류, 제목, 작성일]
   empty: 커피 한 잔과 함께 첫 글을 준비하고 있어요.
@@ -47,5 +47,5 @@ ko:
   none: 검색어와 일치하는 글이 없어요.
   hint: 글 번호를 입력하고 Enter를 누르세요
   error: 이 번호로 등록된 글이 없어요.
-  city: 서울
-  credits: '<a href="https://github.com/raw-anvil/raw-anvil.github.io">마크다운</a>으로 한 줄씩 쓰고 있어요 ♥'
+  city: Seoul, KR
+  credits: 'Made with ♥ and <a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a>'

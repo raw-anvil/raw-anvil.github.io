@@ -18,6 +18,6 @@ permalink: /ja/about/
 
 記事一覧で番号を入力し、Enter キーを押すと記事が開きます。`/` で検索欄に移動し、Esc キーで検索を解除できます。
 
-`1` 記事一覧 · `2` 自己紹介 · `G` GitHub · `R` RSS
+`1` Posts · `2` About · `G` GitHub · `R` RSS
 
 [GitHub](https://github.com/raw-anvil) · [Spring Boot テンプレート](https://github.com/raw-anvil/spring-boot-multi-module-harness) · [RSSで購読](/feed.xml)

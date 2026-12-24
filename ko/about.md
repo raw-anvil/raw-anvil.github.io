@@ -18,6 +18,6 @@ permalink: /ko/about/
 
 글 목록에서 번호를 입력하고 Enter를 누르면 해당 글이 열려요. `/`를 누르면 검색창으로 이동하고, Esc를 누르면 검색어가 지워져요.
 
-`1` 글 목록 · `2` 자기소개 · `G` GitHub · `R` RSS
+`1` Posts · `2` About · `G` GitHub · `R` RSS
 
 [GitHub](https://github.com/raw-anvil) · [Spring Boot 템플릿](https://github.com/raw-anvil/spring-boot-multi-module-harness) · [RSS 구독하기](/feed.xml)

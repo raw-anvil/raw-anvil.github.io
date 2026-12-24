@@ -8,7 +8,7 @@
 <meta property="og:image" content="{{ site.url }}/assets/midnight.png">
 <link rel="icon" href="/assets/icon.png">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.css?v=4">
+<link rel="stylesheet" href="/assets/style.css?v=5">
 <body>
 <header>
 <div class="bar"><span>▣ RAW-ANVIL BBS <small>v1.0</small></span><div class="languages">{% for choice in site.data.ui %}{% assign code = choice[0] %}
@@ -21,9 +21,9 @@
 <img class="scene" alt="" width="900" height="300" fetchpriority="high" loading="eager"
  src="/assets/midnight-900.webp"
  srcset="/assets/midnight-540.webp 540w, /assets/midnight-900.webp 900w, /assets/midnight-1350.webp 1350w, /assets/midnight-1800.webp 1800w"
- sizes="(max-width:640px) 123vw, (max-width:957px) 94vw, 900px">
+ sizes="(max-width:640px) 137vw, (max-width:957px) 94vw, 900px">
 <span>🌙 RAW-ANVIL / DEV LOG</span><strong>{{ ui.banner }}<i></i></strong></a>
-<nav><a href="{{ ui.home }}" accesskey="1">[1] {{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2">[2] {{ ui.about }}</a><a href="https://github.com/raw-anvil">[G] GitHub ↗</a><a href="/feed.xml">[R] RSS</a></nav>
+<nav><a href="{{ ui.home }}" accesskey="1"{% if page.board %} aria-current="page"{% endif %}>[1] {{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2"{% if page.about %} aria-current="page"{% endif %}>[2] {{ ui.about }}</a><a href="https://github.com/raw-anvil">[G] GitHub ↗</a><a href="/feed.xml">[R] RSS</a></nav>
 </header>
 <main>{{ content }}</main>
 <footer><span>© raw-anvil　·　{{ ui.city }}</span><span>{{ ui.credits }}</span></footer>
