@@ -6,9 +6,9 @@
 <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
 <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 140 | escape }}">
 <meta property="og:image" content="{{ site.url }}/assets/midnight.png">
-<link rel="icon" href="/assets/avatar.jpg">
+<link rel="icon" href="/assets/icon.png">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=2">
 <body>
 <header>
 <div class="bar"><span>▣ RAW-ANVIL BBS <small>v1.0</small></span><div class="languages">{% for choice in site.data.ui %}{% assign code = choice[0] %}
@@ -17,7 +17,12 @@
 {% elsif page.about %}{% assign target = choice[1].home | append: 'about/' %}
 {% elsif page.translation_key %}{% assign versions = site.posts | where: "translation_key", page.translation_key | where: "lang", code %}{% assign target = versions.first.url %}
 {% endif %}{% if target %}<a hreflang="{{ code }}" href="{{ target }}"{% if code == lang %} aria-current="page"{% endif %}>{{ code | upcase }}</a>{% endif %}{% endfor %}</div><span class="online">● ONLINE　<time id="clock">KST</time></span></div>
-<a class="hero" href="{{ ui.home }}"><span>★　RAW-ANVIL / DEV LOG</span><strong>Midnight<br>Workshop<i></i></strong></a>
+<a class="hero" href="{{ ui.home }}">
+<img class="scene" alt="" width="900" height="300" fetchpriority="high" loading="eager"
+ src="/assets/midnight-900.webp"
+ srcset="/assets/midnight-540.webp 540w, /assets/midnight-900.webp 900w, /assets/midnight-1350.webp 1350w, /assets/midnight-1800.webp 1800w"
+ sizes="(max-width:640px) 123vw, (max-width:957px) 94vw, 900px">
+<span>★　RAW-ANVIL / DEV LOG</span><strong>Midnight<br>Workshop<i></i></strong></a>
 <nav><a href="{{ ui.home }}" accesskey="1">[1] {{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2">[2] {{ ui.about }}</a><a href="https://github.com/raw-anvil">[G] GitHub ↗</a><a href="/feed.xml">[R] RSS</a></nav>
 </header>
 <main>{{ content }}</main>
