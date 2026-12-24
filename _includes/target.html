@@ -1,0 +1,5 @@
+{% assign target = nil %}
+{% if page.board %}{% assign target = choice[1].home %}
+{% elsif page.about %}{% assign target = choice[1].home | append: 'about/' %}
+{% elsif page.translation_key %}{% assign versions = site.posts | where: "translation_key", page.translation_key | where: "lang", code %}{% assign target = versions.first.url %}
+{% endif %}

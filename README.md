@@ -23,3 +23,7 @@ Galmuri11 by quiple, SIL Open Font License 1.1 (assets/LICENSE.txt).
 
 Add a free-form label such as `topic: Spring Boot` or `topic: 주문 처리` to a post. A single `category:` also works. Use the same label across translations to keep the filter selected when switching languages. Only published topics in the current language appear, most recently used first. The first five appear beside All. More reveals six at a time. Posts without a topic appear under All.
 Space Grotesk by Florian Karsten, SIL Open Font License 1.1 (assets/space-license.txt).
+
+## Search and sharing
+
+Add a short, original `description` in the article language. Optional fields are `image` (public path), `image_alt` and `last_modified_at` (ISO 8601 date for substantive revisions). Keep one translation per language per translation_key. Link sources and explain what was actually tested. The site generates the sitemap, feed, llms.txt, JSON-LD, canonical and alternate URLs during deployment.

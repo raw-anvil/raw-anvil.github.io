@@ -1,23 +1,19 @@
 <!doctype html>
 {% assign lang = page.lang | default: "en" %}{% assign ui = site.data.ui[lang] %}
 <html lang="{{ lang }}">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ ui.title }}</title>
-<meta name="description" content="{{ page.excerpt | default: ui.description | strip_html | normalize_whitespace | truncate: 140 | escape }}">
-<meta property="og:image" content="{{ site.url }}/assets/midnight-1350.webp">
+{% include seo.html %}
 <link rel="icon" href="/assets/icon.png">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml">
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/Galmuri11.woff2">
-<link rel="stylesheet" href="/assets/style.css?v=9">
+<link rel="stylesheet" href="/assets/style.css?v=10">
+</head>
 <body>
 <header>
 <div class="bar"><a class="brand" href="{{ ui.home }}"><svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><path fill="currentColor" d="M0 4h10V2h24v6h-4v2h-6v2h-2v8h4v2h2v4H6v-4h2v-2h5v-8h-3v-2H6V8H3V6H0z"/><path fill="#090b29" d="M14 4h16v2H14z"/></svg>raw-anvil</a><nav><a href="{{ ui.home }}" accesskey="1"{% if page.board %} aria-current="page"{% endif %}>{{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2"{% if page.about %} aria-current="page"{% endif %}>{{ ui.about }}</a><a href="https://github.com/raw-anvil">GitHub ↗</a><a href="/feed.xml">RSS</a></nav><div class="languages">{% for choice in site.data.ui %}{% assign code = choice[0] %}
-{% assign target = nil %}
-{% if page.board %}{% assign target = choice[1].home %}
-{% elsif page.about %}{% assign target = choice[1].home | append: 'about/' %}
-{% elsif page.translation_key %}{% assign versions = site.posts | where: "translation_key", page.translation_key | where: "lang", code %}{% assign target = versions.first.url %}
-{% endif %}{% if target %}<a hreflang="{{ code }}" href="{{ target }}"{% if code == lang %} aria-current="page"{% endif %}>{{ code | upcase }}</a>{% endif %}{% endfor %}</div></div>
+{% include target.html %}{% if target %}<a hreflang="{{ code }}" href="{{ target }}"{% if code == lang %} aria-current="page"{% endif %}>{{ code | upcase }}</a>{% endif %}{% endfor %}</div></div>
 <a class="hero" href="{{ ui.home }}">
 <img class="scene" alt="" width="900" height="300" fetchpriority="high" loading="eager"
  src="/assets/midnight-900.webp"

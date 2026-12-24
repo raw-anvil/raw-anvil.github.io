@@ -4,6 +4,7 @@ layout: default
 {% assign lang = page.lang | default: "en" %}{% assign ui = site.data.ui[lang] %}{% assign posts = site.posts | where: "lang", lang %}
 <section class="board">
 <div class="head"><h1>{{ ui.board }} <small>{% if posts.size < 10 %}0{% endif %}{{ posts.size }}</small></h1>{% if posts.size > 0 %}<input type="search" aria-label="{{ ui.search }}" placeholder="[/] {{ ui.search }}" autocomplete="off">{% endif %}</div>
+<p class="intro"><a href="{{ ui.home }}about/">{{ ui.author }}</a> · {{ ui.intro }}</p>
 <div class="topics" role="group" aria-label="{{ ui.labels[1] }}">
 <a href="#all" data-key="all" aria-current="true">All <small>{{ posts.size }}</small></a>
 <button type="button" id="more" hidden>More +</button>

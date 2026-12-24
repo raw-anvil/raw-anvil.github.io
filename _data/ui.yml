@@ -1,4 +1,9 @@
 en:
+  author: Anvil
+  locale: en_US
+  subject: E-commerce backends, automation & AI
+  bio: Anvil builds backend systems for e-commerce and automates repetitive work with scripts and AI agents.
+  intro: Notes on Spring Boot, e-commerce backends, and workflow automation.
   home: /
   empty_topic: No posts in this category yet.
   title: Midnight Workshop
@@ -16,6 +21,11 @@ en:
   city: Seoul, KR
   credits: 'Made with ♥ and <a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a>'
 ja:
+  author: アンビル
+  locale: ja_JP
+  subject: ECのバックエンド開発・自動化・AI
+  bio: ECのバックエンドを開発するアンビルの自己紹介。スクリプトやAIエージェントで日々の手作業を減らしています。
+  intro: Spring BootやECのバックエンド開発、業務自動化の技術メモです。
   home: /ja/
   empty_topic: このカテゴリにはまだ記事がありません。
   title: アンビルの夜ふかし工房
@@ -33,6 +43,11 @@ ja:
   city: Seoul, KR
   credits: 'Made with ♥ and <a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a>'
 ko:
+  author: 모루
+  locale: ko_KR
+  subject: 커머스 백엔드·자동화·AI
+  bio: 커머스 백엔드 개발자 모루입니다. 스크립트와 AI 에이전트로 반복 업무를 줄이고 결과를 검증하는 도구를 만듭니다.
+  intro: Spring Boot와 커머스 백엔드 개발, 업무 자동화에 관한 기록입니다.
   home: /ko/
   empty_topic: 아직 이 주제의 글이 없어요.
   title: 모루의 심야 작업실

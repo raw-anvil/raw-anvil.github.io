@@ -1,0 +1,22 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# Midnight Workshop
+
+> Personal engineering blog by Anvil (raw-anvil) about e-commerce backend development, workflow automation and AI. Articles are published in English, Japanese and Korean when translations are available.
+
+## Site
+{% for pair in site.data.ui %}{% assign info = pair[1] %}
+- [{{ info.title }}]({{ info.home | absolute_url }}): {{ info.description }}
+- [{{ info.author }}]({{ info.home | append: 'about/' | absolute_url }}): {{ info.bio }}
+{% endfor %}
+- [GitHub](https://github.com/raw-anvil)
+- [Spring Boot multi-module harness](https://github.com/raw-anvil/spring-boot-multi-module-harness): The author's project template with shared Gradle checks.
+- [Atom feed]({{ site.url }}/feed.xml)
+- [Sitemap]({{ site.url }}/sitemap.xml)
+{% if site.posts.size > 0 %}
+## Articles
+{% for post in site.posts %}
+- [{{ post.title | strip_html | normalize_whitespace }}]({{ post.url | absolute_url }}): {{ post.lang }} · {{ post.date | date: "%Y-%m-%d" }} · {{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 150 }}
+{% endfor %}{% endif %}

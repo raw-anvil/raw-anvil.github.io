@@ -3,6 +3,7 @@ layout: post
 about: true
 lang: ja
 title: アンビルです 👋
+description: ECのバックエンドを開発するアンビルの自己紹介。スクリプトやAIエージェントで日々の手作業を減らしています。
 topic: SYSOP
 permalink: /ja/about/
 ---
@@ -14,10 +15,12 @@ permalink: /ja/about/
 
 スクリプトを書いたり、AIエージェントに任せて結果をチェックする仕組みを作ったり。いちばんうれしいのは、手順をひとつ丸ごと省けたときです。
 
+4つのモジュールをまとめて用意できる [Spring Boot テンプレート](https://github.com/raw-anvil/spring-boot-multi-module-harness) を作りました。開発者も Codex も Claude Code も、同じ Gradle タスクで変更を検証できます。
+
 ## ⌨️ キーボードショートカット
 
 記事一覧で番号を入力し、Enter キーを押すと記事が開きます。`/` で検索欄に移動し、Esc キーで検索を解除できます。
 
 `1` Posts · `2` About · `G` GitHub · `R` RSS
 
-[GitHub](https://github.com/raw-anvil) · [Spring Boot テンプレート](https://github.com/raw-anvil/spring-boot-multi-module-harness) · [RSSで購読](/feed.xml)
+[GitHub](https://github.com/raw-anvil) · [RSSで購読](/feed.xml)
