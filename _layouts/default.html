@@ -5,28 +5,28 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ ui.title }}</title>
 <meta name="description" content="{{ page.excerpt | default: ui.description | strip_html | normalize_whitespace | truncate: 140 | escape }}">
-<meta property="og:image" content="{{ site.url }}/assets/midnight.png">
+<meta property="og:image" content="{{ site.url }}/assets/seoul-1350.webp">
 <link rel="icon" href="/assets/icon.png">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.css?v=6">
+<link rel="stylesheet" href="/assets/style.css?v=7">
 <body>
 <header>
-<div class="bar"><span>▣ RAW-ANVIL BBS <small>v1.0</small></span><div class="languages">{% for choice in site.data.ui %}{% assign code = choice[0] %}
+<div class="bar"><a class="brand" href="{{ ui.home }}"><svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><path fill="currentColor" d="M0 5h10l2-3h22l-3 7h-6l-4 5v3l6 5v3H7v-3l7-5v-3l-4-4H6z"/><path fill="#070911" d="M15 5h14l-1 2H14z"/></svg>raw-anvil</a><nav><a href="{{ ui.home }}" accesskey="1"{% if page.board %} aria-current="page"{% endif %}>{{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2"{% if page.about %} aria-current="page"{% endif %}>{{ ui.about }}</a><a href="https://github.com/raw-anvil">GitHub ↗</a><a href="/feed.xml">RSS</a></nav><div class="languages">{% for choice in site.data.ui %}{% assign code = choice[0] %}
 {% assign target = nil %}
 {% if page.board %}{% assign target = choice[1].home %}
 {% elsif page.about %}{% assign target = choice[1].home | append: 'about/' %}
 {% elsif page.translation_key %}{% assign versions = site.posts | where: "translation_key", page.translation_key | where: "lang", code %}{% assign target = versions.first.url %}
-{% endif %}{% if target %}<a hreflang="{{ code }}" href="{{ target }}"{% if code == lang %} aria-current="page"{% endif %}>{{ code | upcase }}</a>{% endif %}{% endfor %}</div><span class="online">● ONLINE　<time id="clock">KST</time></span></div>
+{% endif %}{% if target %}<a hreflang="{{ code }}" href="{{ target }}"{% if code == lang %} aria-current="page"{% endif %}>{{ code | upcase }}</a>{% endif %}{% endfor %}</div></div>
 <a class="hero" href="{{ ui.home }}">
 <img class="scene" alt="" width="900" height="300" fetchpriority="high" loading="eager"
- src="/assets/midnight-900.webp"
- srcset="/assets/midnight-540.webp 540w, /assets/midnight-900.webp 900w, /assets/midnight-1350.webp 1350w, /assets/midnight-1800.webp 1800w"
- sizes="(max-width:640px) 137vw, (max-width:957px) 94vw, 900px">
-<span>🌙 RAW-ANVIL / DEV LOG</span><strong>{{ ui.banner }}<i></i></strong></a>
+ src="/assets/seoul-900.webp"
+ srcset="/assets/seoul-540.webp 540w, /assets/seoul-900.webp 900w, /assets/seoul-1350.webp 1350w, /assets/seoul-1800.webp 1800w"
+ sizes="(max-width:640px) 170vw, (max-width:1180px) 94vw, 1100px">
+<div class="mast"><span class="eyebrow">SEOUL <time id="clock">KST</time></span><strong>{{ ui.banner | replace: '<br>', '<br><em>' }}</em><i></i></strong></div></a>
 <nav><a href="{{ ui.home }}" accesskey="1"{% if page.board %} aria-current="page"{% endif %}>[1] {{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2"{% if page.about %} aria-current="page"{% endif %}>[2] {{ ui.about }}</a><a href="https://github.com/raw-anvil">[G] GitHub ↗</a><a href="/feed.xml">[R] RSS</a></nav>
 </header>
 <main>{{ content }}</main>
-<footer><span>© raw-anvil　·　{{ ui.city }}</span><span>{{ ui.credits }}</span></footer>
+<footer><span>© raw-anvil　·　{{ ui.city }}</span><a class="source" href="https://github.com/raw-anvil/raw-anvil.github.io">&lt;/&gt; Source</a></footer>
 <script>
 function tick(){document.getElementById('clock').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul'})+' KST'}
 tick();setInterval(tick,1000)

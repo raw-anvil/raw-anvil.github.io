@@ -3,7 +3,7 @@ layout: default
 ---
 {% assign lang = page.lang | default: "en" %}{% assign ui = site.data.ui[lang] %}{% assign posts = site.posts | where: "lang", lang %}
 <section class="board">
-<div class="head"><h1>💾 {{ ui.board }} <small>({{ posts.size }})</small></h1>{% if posts.size > 0 %}<input type="search" aria-label="{{ ui.search }}" placeholder="[/] {{ ui.search }}" autocomplete="off">{% endif %}</div>
+<div class="head"><h1>{{ ui.board }} <small>{% if posts.size < 10 %}0{% endif %}{{ posts.size }}</small></h1>{% if posts.size > 0 %}<input type="search" aria-label="{{ ui.search }}" placeholder="[/] {{ ui.search }}" autocomplete="off">{% endif %}</div>
 <div class="topics" role="group" aria-label="{{ ui.labels[1] }}">
 <a href="#all" data-key="all" aria-current="true">All <small>{{ posts.size }}</small></a>
 <button type="button" id="more" hidden>More +</button>
@@ -13,9 +13,13 @@ layout: default
 {% assign slug = post.topic | default: post.category | strip | downcase %}
 <a data-topic="{{ slug | escape }}" class="line entry" href="{{ post.url }}"><span>{{ forloop.rindex | prepend: '00' | slice: -3,3 }}</span><b>{{ post.topic | default: post.category | escape }}</b><span>{{ post.title | escape }}{% if forloop.first %} <em>N</em>{% endif %}</span><span>{{ post.date | date: "%y.%m.%d" }}</span></a>
 {% endfor %}
-<p class="blank" id="empty" role="status"{% if posts.size > 0 %} hidden{% endif %}>☕ {{ ui.empty }}</p>
+<div class="idle"{% if posts.size > 0 %} hidden{% endif %}>
+<svg viewBox="0 0 44 40" width="52" height="48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="bevel" aria-hidden="true">
+<path d="M6 16h24v11l-5 5H11l-5-5zM30 18h6l2 2v4l-3 3h-5M3 36h34"/>
+<path stroke="#fa78cf" d="M13 12V9l3-3V2m6 10V9l3-3V2"/><path d="M12 20v5l2 2"/></svg></div>
+<p class="blank" id="empty" role="status"{% if posts.size > 0 %} hidden{% endif %}>{{ ui.empty }}</p>
 </section>
-<div class="prompt"><b>guest@anvil:~$</b> {% if posts.size > 0 %}<span id="hint">{{ ui.hint }}</span>{% endif %}<i></i></div>
+{% if posts.size > 0 %}<div class="prompt"><span id="hint">{{ ui.hint }}</span></div>{% endif %}
 <script>
 const q=document.querySelector('input'), rows=[...document.querySelectorAll('.entry')],hint=document.querySelector('#hint')
 const more=document.querySelector('#more'), empty=document.querySelector('#empty')
@@ -59,7 +63,7 @@ function filter(){
  const key=choice.dataset.key,term=q?.value.trim().toLowerCase()||''
  for(const row of rows)row.hidden=(key!=='all'&&key!==row.dataset.topic)||!row.textContent.toLowerCase().includes(term)
  empty.hidden=rows.some(row=>!row.hidden)
- empty.textContent=term?{{ ui.none | jsonify }}:key==='all'?'☕ '+{{ ui.empty | jsonify }}:{{ ui.empty_topic | jsonify }}
+ empty.textContent=term?{{ ui.none | jsonify }}:key==='all'?{{ ui.empty | jsonify }}:{{ ui.empty_topic | jsonify }}
  for(const a of document.querySelectorAll('.languages a'))a.hash=key==='all'?'':encodeURIComponent(key)
 }
 if(q)q.oninput=filter

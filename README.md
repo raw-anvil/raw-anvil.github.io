@@ -22,3 +22,4 @@ Galmuri11 by quiple, SIL Open Font License 1.1 (assets/LICENSE.txt).
 ## Topics
 
 Add a free-form label such as `topic: Spring Boot` or `topic: 주문 처리` to a post. A single `category:` also works. Use the same label across translations to keep the filter selected when switching languages. Only published topics in the current language appear, most recently used first. The first five appear beside All. More reveals six at a time. Posts without a topic appear under All.
+Space Grotesk by Florian Karsten, SIL Open Font License 1.1 (assets/space-license.txt).
