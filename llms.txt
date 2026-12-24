@@ -4,7 +4,7 @@ permalink: /llms.txt
 ---
 # Midnight Workshop
 
-> Personal engineering blog by Anvil (raw-anvil) about e-commerce backend development, workflow automation and AI. Articles are published in English, Japanese and Korean when translations are available.
+> Personal engineering blog by Anvil (raw-anvil) about product engineering in e-commerce, workflow automation and AI. Articles are published in English, Japanese and Korean when translations are available.
 
 ## Site
 {% for pair in site.data.ui %}{% assign info = pair[1] %}

@@ -1,14 +1,14 @@
 en:
   author: Anvil
   locale: en_US
-  subject: E-commerce backends, automation & AI
-  bio: Anvil builds backend systems for e-commerce and automates repetitive work with scripts and AI agents.
-  intro: Notes on Spring Boot, e-commerce backends, and workflow automation.
+  subject: Product Engineer · E-commerce, automation & AI
+  bio: Anvil is a Product Engineer in e-commerce who automates repetitive work with scripts and AI agents.
+  intro: Notes on Spring Boot, product engineering in e-commerce, and workflow automation.
   home: /
   empty_topic: No posts in this category yet.
   title: Midnight Workshop
   banner: Midnight<br>Workshop
-  description: "Anvil’s notes on e-commerce backends, automation, and AI."
+  description: "Anvil’s notes on product engineering in e-commerce, automation, and AI."
   posts: Posts
   about: About
   board: Dev Log
@@ -23,14 +23,14 @@ en:
 ja:
   author: アンビル
   locale: ja_JP
-  subject: ECのバックエンド開発・自動化・AI
-  bio: ECのバックエンドを開発するアンビルの自己紹介。スクリプトやAIエージェントで日々の手作業を減らしています。
-  intro: Spring BootやECのバックエンド開発、業務自動化の技術メモです。
+  subject: Product Engineer · EC・自動化・AI
+  bio: EC分野で働くProduct Engineer、アンビルの自己紹介。スクリプトやAIエージェントで日々の手作業を減らしています。
+  intro: Spring BootやECのプロダクト開発、業務自動化の技術メモです。
   home: /ja/
   empty_topic: このカテゴリにはまだ記事がありません。
   title: アンビルの夜ふかし工房
   banner: アンビルの<br>夜ふかし工房
-  description: ECのバックエンド開発や業務の自動化、AIの活用について、アンビルが書き留める技術メモ。
+  description: ECのプロダクト開発や業務の自動化、AIの活用について、アンビルが書き留める技術メモ。
   posts: Posts
   about: About
   board: 開発メモ
@@ -45,14 +45,14 @@ ja:
 ko:
   author: 모루
   locale: ko_KR
-  subject: 커머스 백엔드·자동화·AI
-  bio: 커머스 백엔드 개발자 모루입니다. 스크립트와 AI 에이전트로 반복 업무를 줄이고 결과를 검증하는 도구를 만듭니다.
-  intro: Spring Boot와 커머스 백엔드 개발, 업무 자동화에 관한 기록입니다.
+  subject: Product Engineer · 커머스·자동화·AI
+  bio: 커머스 분야에서 일하는 Product Engineer 모루입니다. 스크립트와 AI 에이전트로 반복 업무를 줄이고 결과를 검증하는 도구를 만듭니다.
+  intro: Spring Boot와 커머스 프로덕트 개발, 업무 자동화에 관한 기록입니다.
   home: /ko/
   empty_topic: 아직 이 주제의 글이 없어요.
   title: 모루의 심야 작업실
   banner: 모루의<br>심야 작업실
-  description: 모루가 커머스 백엔드를 개발하며 고민한 자동화와 AI 활용법을 기록합니다.
+  description: 모루가 커머스 프로덕트를 개발하며 고민한 자동화와 AI 활용법을 기록합니다.
   posts: Posts
   about: About
   board: 개발 일지
