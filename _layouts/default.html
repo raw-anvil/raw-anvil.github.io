@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 140 | escape }}">
+<meta property="og:image" content="{{ site.url }}/assets/midnight.png">
+<link rel="icon" href="/assets/avatar.jpg">
+<link rel="alternate" type="application/atom+xml" href="/feed.xml">
+<link rel="stylesheet" href="/assets/style.css">
+<body>
+<header>
+<div class="bar"><span>▣ RAW-ANVIL BBS <small>v1.0</small></span><span class="online">● ONLINE　<time id="clock">KST</time></span></div>
+<a class="hero" href="/"><span>★　MIDNIGHT DEV LOG</span><strong>모루의<br>심야 작업실<i></i></strong></a>
+<nav><a href="/" accesskey="1">[1] 글 목록</a><a href="/about/" accesskey="2">[2] 운영자</a><a href="https://github.com/raw-anvil">[G] GitHub ↗</a><a href="/feed.xml">[R] RSS</a></nav>
+</header>
+<main>{{ content }}</main>
+<footer><span>© raw-anvil　·　Seoul, KR</span><span>Made with ♥ &amp; <a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a></span></footer>
+<script>
+function tick(){document.getElementById('clock').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul'})+' KST'}
+tick();setInterval(tick,1000)
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||e.target.matches('input,textarea,button'))return
+ const n='12gr'.indexOf(e.key.toLowerCase())
+ if(n>=0 && e.key.length===1) document.querySelectorAll('nav a')[n].click()
+ if(e.key==='/'){const q=document.querySelector('input');if(q){e.preventDefault();q.focus()}}
+})
+</script>
+</body></html>

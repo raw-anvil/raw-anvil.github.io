@@ -1,0 +1,9 @@
+title: 모루의 심야 작업실
+description: 커머스 백엔드와 자동화, AI에 관한 모루의 개발 일지
+url: https://raw-anvil.github.io
+timezone: Asia/Seoul
+permalink: /log/:title/
+future: true
+plugins:
+  - jekyll-feed
+exclude: [README.md]
