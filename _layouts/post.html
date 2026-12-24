@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign lang = page.lang | default: "en" %}{% assign ui = site.data.ui[lang] %}{% assign slug = page.topic | downcase %}
-<article><small>{% if site.data.topics[slug] %}<a href="{{ ui.home }}#{{ slug }}">{{ site.data.topics[slug][lang] }}</a>{% else %}{{ page.topic | escape }}{% endif %}{% if page.date %}　/　{{ page.date | date: "%Y.%m.%d" }}{% endif %}</small>
+{% assign lang = page.lang | default: "en" %}{% assign ui = site.data.ui[lang] %}{% assign slug = page.topic | default: page.category | strip | downcase %}
+<article><small>{% if page.about %}SYSOP{% elsif slug != "" %}<a href="{{ ui.home }}#{{ slug | url_encode | replace: '+', '%20' }}">{{ page.topic | default: page.category | escape }}</a>{% endif %}{% if page.date %}　/　{{ page.date | date: "%Y.%m.%d" }}{% endif %}</small>
 <h1>{{ page.title | escape }}</h1>{{ content }}</article>
 <div class="back"><a href="{{ ui.home }}">← {{ ui.posts }}</a></div>

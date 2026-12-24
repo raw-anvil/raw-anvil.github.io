@@ -21,4 +21,4 @@ Galmuri11 by quiple, SIL Open Font License 1.1 (assets/LICENSE.txt).
 
 ## Topics
 
-Set `topic:` to one of `backend`, `commerce`, `automation`, `ai`, or `tools`. Use the same key for each translation. Labels come from `_data/topics.yml`. Link directly to a filtered board with a URL like `/ko/#backend`.
+Add a free-form label such as `topic: Spring Boot` or `topic: 주문 처리` to a post. A single `category:` also works. Use the same label across translations to keep the filter selected when switching languages. Only published topics in the current language appear, most recently used first. The first five appear beside All. More reveals six at a time. Posts without a topic appear under All.

@@ -5,24 +5,53 @@ layout: default
 <section class="board">
 <div class="head"><h1>💾 {{ ui.board }} <small>({{ posts.size }})</small></h1>{% if posts.size > 0 %}<input type="search" aria-label="{{ ui.search }}" placeholder="[/] {{ ui.search }}" autocomplete="off">{% endif %}</div>
 <div class="topics" role="group" aria-label="{{ ui.labels[1] }}">
-{% for pair in site.data.topics %}{% assign key = pair[0] %}
-<a href="#{{ key }}" data-key="{{ key }}"{% if key == 'all' %} aria-current="true"{% endif %}>{{ pair[1][lang] }} <small>0</small></a>
-{% endfor %}
+<a href="#all" data-key="all" aria-current="true">All <small>{{ posts.size }}</small></a>
+<button type="button" id="more" hidden>More +</button>
 </div>
 <div class="line labels">{% for item in ui.labels %}<span>{{ item }}</span>{% endfor %}</div>
 {% for post in posts %}
-{% assign slug = post.topic | downcase %}
-<a data-topic="{{ slug | escape }}" class="line entry" href="{{ post.url }}"><span>{{ forloop.rindex | prepend: '00' | slice: -3,3 }}</span><b>{{ site.data.topics[slug][lang] | default: post.topic | escape }}</b><span>{{ post.title | escape }}{% if forloop.first %} <em>N</em>{% endif %}</span><span>{{ post.date | date: "%y.%m.%d" }}</span></a>
+{% assign slug = post.topic | default: post.category | strip | downcase %}
+<a data-topic="{{ slug | escape }}" class="line entry" href="{{ post.url }}"><span>{{ forloop.rindex | prepend: '00' | slice: -3,3 }}</span><b>{{ post.topic | default: post.category | escape }}</b><span>{{ post.title | escape }}{% if forloop.first %} <em>N</em>{% endif %}</span><span>{{ post.date | date: "%y.%m.%d" }}</span></a>
 {% endfor %}
 <p class="blank" id="empty" role="status"{% if posts.size > 0 %} hidden{% endif %}>☕ {{ ui.empty }}</p>
 </section>
 <div class="prompt"><b>guest@anvil:~$</b> {% if posts.size > 0 %}<span id="hint">{{ ui.hint }}</span>{% endif %}<i></i></div>
 <script>
 const q=document.querySelector('input'), rows=[...document.querySelectorAll('.entry')],hint=document.querySelector('#hint')
-const filters=[...document.querySelectorAll('[data-key]')],empty=document.querySelector('#empty')
-for(const a of filters)a.querySelector('small').textContent=rows.filter(r=>a.dataset.key==='all'||a.dataset.key===r.dataset.topic).length
+const more=document.querySelector('#more'), empty=document.querySelector('#empty')
+const groups=new Map()
+for(const row of rows){
+ const key=row.dataset.topic
+ if(!key||key==='all')continue
+ if(!groups.has(key))groups.set(key,{name:row.querySelector('b').textContent.trim(),count:0})
+ groups.get(key).count++
+}
+for(const [key,group] of groups){
+ const a=document.createElement('a'),count=document.createElement('small')
+ a.href='#'+encodeURIComponent(key)
+ a.dataset.key=key
+ count.textContent=group.count
+ a.append(group.name,' ',count)
+ more.before(a)
+}
+const filters=[...document.querySelectorAll('[data-key]')]
+let limit=6
+function renderTopics(){
+ filters.forEach((a,i)=>a.hidden=i>=limit)
+ more.hidden=limit>=filters.length
+}
+more.onclick=()=>{
+ const first=filters[limit]
+ limit+=6
+ renderTopics()
+ first?.focus()
+}
 function filter(){
- const choice=filters.find(a=>a.hash===location.hash)||filters[0]
+ let hash=''
+ try{hash=decodeURIComponent(location.hash.slice(1))}catch{}
+ const choice=filters.find(a=>a.dataset.key===hash)||filters[0]
+ limit=Math.max(limit,6*(1+Math.floor(filters.indexOf(choice)/6)))
+ renderTopics()
  for(const a of filters){
    if(a===choice)a.setAttribute('aria-current','true')
    else a.removeAttribute('aria-current')
@@ -31,7 +60,7 @@ function filter(){
  for(const row of rows)row.hidden=(key!=='all'&&key!==row.dataset.topic)||!row.textContent.toLowerCase().includes(term)
  empty.hidden=rows.some(row=>!row.hidden)
  empty.textContent=term?{{ ui.none | jsonify }}:key==='all'?'☕ '+{{ ui.empty | jsonify }}:{{ ui.empty_topic | jsonify }}
- for(const a of document.querySelectorAll('.languages a'))a.hash=key==='all'?'':key
+ for(const a of document.querySelectorAll('.languages a'))a.hash=key==='all'?'':encodeURIComponent(key)
 }
 if(q)q.oninput=filter
 window.addEventListener('hashchange',filter)

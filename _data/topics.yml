@@ -1,6 +1,0 @@
-all: {en: All, ja: All, ko: All}
-backend: {en: Backend, ja: Backend, ko: Backend}
-commerce: {en: Commerce, ja: Commerce, ko: Commerce}
-automation: {en: Automation, ja: Automation, ko: Automation}
-ai: {en: AI, ja: AI, ko: AI}
-tools: {en: Dev Tools, ja: Dev Tools, ko: Dev Tools}
