@@ -2,18 +2,22 @@
 layout: post
 about: true
 lang: ja
-title: 管理人について
+title: アンビルです 👋
 topic: SYSOP
 permalink: /ja/about/
 ---
-<img src="/assets/avatar.jpg" width="112" height="112" alt="Anvil">
+<img src="/assets/avatar.jpg" width="112" height="112" alt="金床にちょこんと座る鍛冶屋">
 
-ECのバックエンドエンジニア、Anvilです。
+普段はECサイトのバックエンドを開発しています。つい気になってしまうのが、システムとシステムの間に残る、ちょっとした手作業です。
 
-毎週同じ値を別の画面にコピーする作業があったら、その値がどこから来て、どこへ行くのかをたどります。スクリプトを書いたり、AIエージェントの作業を検証する仕組みを作ったりします。いちばんうれしいのは、作業そのものをなくせたときです。
+たとえば、毎朝、注文番号を別の画面にコピペする作業。この番号はどこから来て、誰が何に使うんだろう。そもそも、人の手で移す必要はあるんだろうか。そんなところから、仕事の流れをたどっていきます。
 
-## ショートカット
+スクリプトを書いたり、AIエージェントに任せて結果をチェックする仕組みを作ったり。いちばんうれしいのは、手順をひとつ丸ごと省けたときです。
 
-記事番号を入力して Enter で開きます。`/` で検索、Esc で解除。`1` は記事一覧、`2` は管理人、`G` は GitHub、`R` はフィードです。
+## ⌨️ キーボードショートカット
 
-[GitHub](https://github.com/raw-anvil) · [Spring Boot Multi-Module Harness](https://github.com/raw-anvil/spring-boot-multi-module-harness) · [RSS](/feed.xml)
+記事一覧で番号を入力し、Enter キーを押すと記事が開きます。`/` で検索欄に移動し、Esc キーで検索を解除できます。
+
+`1` 記事一覧 · `2` 自己紹介 · `G` GitHub · `R` RSS
+
+[GitHub](https://github.com/raw-anvil) · [Spring Boot テンプレート](https://github.com/raw-anvil/spring-boot-multi-module-harness) · [RSSで購読](/feed.xml)

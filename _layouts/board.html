@@ -3,11 +3,11 @@ layout: default
 ---
 {% assign lang = page.lang | default: "en" %}{% assign ui = site.data.ui[lang] %}{% assign posts = site.posts | where: "lang", lang %}
 <section class="board">
-<div class="head"><h1>▤ {{ ui.board }} <small>({{ posts.size }})</small></h1>{% if posts.size > 0 %}<input type="search" aria-label="{{ ui.search }}" placeholder="[/] {{ ui.search }}" autocomplete="off">{% endif %}</div>
+<div class="head"><h1>💾 {{ ui.board }} <small>({{ posts.size }})</small></h1>{% if posts.size > 0 %}<input type="search" aria-label="{{ ui.search }}" placeholder="[/] {{ ui.search }}" autocomplete="off">{% endif %}</div>
 <div class="line labels">{% for item in ui.labels %}<span>{{ item }}</span>{% endfor %}</div>
 {% for post in posts %}
 <a class="line entry" href="{{ post.url }}"><span>{{ forloop.rindex | prepend: '00' | slice: -3,3 }}</span><b>{{ post.topic }}</b><span>{{ post.title | escape }}{% if forloop.first %} <em>N</em>{% endif %}</span><span>{{ post.date | date: "%y.%m.%d" }}</span></a>
-{% else %}<p class="blank">{{ ui.empty }}</p>{% endfor %}
+{% else %}<p class="blank">☕ {{ ui.empty }}</p>{% endfor %}
 <p hidden id="empty">{{ ui.none }}</p>
 </section>
 <div class="prompt"><b>guest@anvil:~$</b> {% if posts.size > 0 %}<span id="hint">{{ ui.hint }}</span>{% endif %}<i></i></div>
@@ -18,6 +18,7 @@ let digits='',timer
 document.addEventListener('keydown',e=>{
  if(e.ctrlKey||e.altKey||e.metaKey)return
  if(e.key==='Escape'){q.value='';q.oninput();q.blur();reset()}
+ if(e.isComposing)return
  if(e.target===q){if(e.key==='Enter')rows.find(r=>!r.hidden)?.click();return}
  if(/^[0-9]$/.test(e.key)){digits=(digits+e.key).slice(-3);hint.textContent=digits+' ↵';clearTimeout(timer);timer=setTimeout(reset,5000)}
  if(e.key==='Enter'&&digits){e.preventDefault();const row=rows[rows.length-Number(digits)];if(row)row.click();else{digits='';hint.textContent='{{ ui.error }}'}}

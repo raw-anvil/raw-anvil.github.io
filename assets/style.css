@@ -49,3 +49,7 @@ pre{overflow:auto;background:#04081e;padding:15px;border-left:3px solid #6374da}
 .hero strong{font-size:clamp(23px,4.9vw,49px)}
 :lang(ja) article{word-break:normal}
 @media(max-width:640px){.online{font-size:0}.online time{font-size:10px}.bar{padding-inline:8px}.languages{gap:8px}.hero strong{font-size:6.5vw}.hero span{font-size:9px}nav{font-size:clamp(10px,3vw,12px)}}
+.blank{word-break:keep-all;text-wrap:balance}
+html:lang(ja) .blank{word-break:normal;line-break:strict}
+html:lang(ja) .hero strong{font-size:clamp(20px,4.4vw,45px)}
+@media(max-width:640px){html:lang(ja) .hero strong{font-size:5.7vw}.blank{font-size:14px;padding:22px 10px}.head h1{font-size:17px}}

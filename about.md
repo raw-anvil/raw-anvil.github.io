@@ -2,18 +2,22 @@
 layout: post
 about: true
 lang: en
-title: About Anvil
+title: "Hey, I’m Anvil 👋"
 topic: SYSOP
 permalink: /about/
 ---
-<img src="/assets/avatar.jpg" width="112" height="112" alt="Anvil">
+<img src="/assets/avatar.jpg" width="112" height="112" alt="A tiny blacksmith perched on an anvil">
 
-I’m Anvil, a backend engineer in e-commerce.
+I build backend systems for e-commerce. I’m especially curious about the work that happens between systems.
 
-When someone copies the same value between two screens every week, I like to follow it from source to destination. Sometimes I write a script. Sometimes I build a check for an AI agent. My favorite fix is finding a step we can drop entirely.
+Say someone copies an order number from one screen to another every morning. I want to know where that number came from, who needs it, and why it takes a person to get it there.
 
-## Keyboard shortcuts
+Sometimes I write a script. Sometimes I put an AI agent to work and build a way to check the result. My favorite fix? Making the whole step disappear.
 
-Type a post number and press Enter. Use `/` to search and Esc to clear. Press `1` for posts, `2` for this page, `G` for GitHub, or `R` for the feed.
+## ⌨️ Keyboard shortcuts
 
-[GitHub](https://github.com/raw-anvil) · [Spring Boot Multi-Module Harness](https://github.com/raw-anvil/spring-boot-multi-module-harness) · [RSS](/feed.xml)
+On the board, type a post number and hit Enter to open it. Press `/` to search and Esc to clear.
+
+`1` Posts · `2` About · `G` GitHub · `R` RSS
+
+[GitHub](https://github.com/raw-anvil) · [Spring Boot template](https://github.com/raw-anvil/spring-boot-multi-module-harness) · [Subscribe via RSS](/feed.xml)

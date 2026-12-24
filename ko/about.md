@@ -1,21 +1,23 @@
 ---
 layout: post
-lang: ko
 about: true
-title: 모루라는 이름으로
+lang: ko
+title: 안녕하세요, 모루입니다 👋
 topic: SYSOP
 permalink: /ko/about/
 ---
-<img src="/assets/avatar.jpg" width="112" height="112" alt="모루에 앉은 고양이 대장장이">
+<img src="/assets/avatar.jpg" width="112" height="112" alt="모루 위에 걸터앉은 꼬마 대장장이">
 
-안녕하세요. 커머스 백엔드 개발자 모루입니다.
+커머스 백엔드를 개발해요. 시스템과 시스템 사이에 남아 있는 자잘한 수작업에 유독 눈이 갑니다.
 
-누군가 매주 같은 화면을 열어 같은 값을 복사한다면, 그 값이 어디서 출발해서 누구에게 도착하는지 따라가 봅니다. 한 단계를 지우거나, 스크립트를 짜거나, AI에게 일을 맡기고 결과를 확인하는 도구를 만듭니다.
+가령 누군가 매일 아침 주문 번호를 복사해서 다른 화면에 붙여 넣는다고 해볼게요. 이 번호는 어디서 왔을까? 누가 어디에 쓰는 걸까? 꼭 사람이 옮겨야 할까? 그렇게 일의 흐름을 하나씩 따라가 봐요.
 
-이곳에는 그런 작업을 하면서 내린 결정과 그 근거를 적습니다.
+스크립트를 짜기도 하고, AI 에이전트에 일을 맡긴 뒤 결과를 검증하는 도구를 만들기도 해요. 제일 신나는 순간은 그 단계를 통째로 없애도 된다는 걸 알아냈을 때예요.
 
-[GitHub](https://github.com/raw-anvil) · [Spring Boot 멀티모듈 템플릿](https://github.com/raw-anvil/spring-boot-multi-module-harness) · [글 구독](/feed.xml)
+## ⌨️ 단축키
 
-## 단축키
+글 목록에서 번호를 입력하고 Enter를 누르면 해당 글이 열려요. `/`를 누르면 검색창으로 이동하고, Esc를 누르면 검색어가 지워져요.
 
-목록에서 글 번호를 누르고 Enter를 치면 글이 열립니다. `/`로 검색하고 Esc로 지울 수 있습니다. `1`은 목록, `2`는 운영자 소개, `G`는 GitHub, `R`은 구독 피드입니다.
+`1` 글 목록 · `2` 자기소개 · `G` GitHub · `R` RSS
+
+[GitHub](https://github.com/raw-anvil) · [Spring Boot 템플릿](https://github.com/raw-anvil/spring-boot-multi-module-harness) · [RSS 구독하기](/feed.xml)

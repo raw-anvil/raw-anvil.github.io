@@ -3,12 +3,12 @@
 <html lang="{{ lang }}">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
-<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 140 | escape }}">
+<title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ ui.title }}</title>
+<meta name="description" content="{{ page.excerpt | default: ui.description | strip_html | normalize_whitespace | truncate: 140 | escape }}">
 <meta property="og:image" content="{{ site.url }}/assets/midnight.png">
 <link rel="icon" href="/assets/icon.png">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.css?v=2">
+<link rel="stylesheet" href="/assets/style.css?v=3">
 <body>
 <header>
 <div class="bar"><span>▣ RAW-ANVIL BBS <small>v1.0</small></span><div class="languages">{% for choice in site.data.ui %}{% assign code = choice[0] %}
@@ -22,11 +22,11 @@
  src="/assets/midnight-900.webp"
  srcset="/assets/midnight-540.webp 540w, /assets/midnight-900.webp 900w, /assets/midnight-1350.webp 1350w, /assets/midnight-1800.webp 1800w"
  sizes="(max-width:640px) 123vw, (max-width:957px) 94vw, 900px">
-<span>★　RAW-ANVIL / DEV LOG</span><strong>Midnight<br>Workshop<i></i></strong></a>
+<span>🌙 RAW-ANVIL / DEV LOG</span><strong>{{ ui.banner }}<i></i></strong></a>
 <nav><a href="{{ ui.home }}" accesskey="1">[1] {{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2">[2] {{ ui.about }}</a><a href="https://github.com/raw-anvil">[G] GitHub ↗</a><a href="/feed.xml">[R] RSS</a></nav>
 </header>
 <main>{{ content }}</main>
-<footer><span>© raw-anvil　·　Seoul, KR</span><span>Made with ♥ &amp; <a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a></span></footer>
+<footer><span>© raw-anvil　·　{{ ui.city }}</span><span>{{ ui.credits }}</span></footer>
 <script>
 function tick(){document.getElementById('clock').textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Seoul'})+' KST'}
 tick();setInterval(tick,1000)
