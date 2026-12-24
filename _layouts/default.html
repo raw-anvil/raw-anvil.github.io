@@ -21,9 +21,8 @@
 <img class="scene" alt="" width="900" height="300" fetchpriority="high" loading="eager"
  src="/assets/seoul-900.webp"
  srcset="/assets/seoul-540.webp 540w, /assets/seoul-900.webp 900w, /assets/seoul-1350.webp 1350w, /assets/seoul-1800.webp 1800w"
- sizes="(max-width:640px) 170vw, (max-width:1180px) 94vw, 1100px">
+ sizes="(max-width:680px) 170vw, (max-width:1180px) 94vw, 1100px">
 <div class="mast"><span class="eyebrow">SEOUL <time id="clock">KST</time></span><strong>{{ ui.banner | replace: '<br>', '<br><em>' }}</em><i></i></strong></div></a>
-<nav><a href="{{ ui.home }}" accesskey="1"{% if page.board %} aria-current="page"{% endif %}>[1] {{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2"{% if page.about %} aria-current="page"{% endif %}>[2] {{ ui.about }}</a><a href="https://github.com/raw-anvil">[G] GitHub ↗</a><a href="/feed.xml">[R] RSS</a></nav>
 </header>
 <main>{{ content }}</main>
 <footer><span>© raw-anvil　·　{{ ui.city }}</span><a class="source" href="https://github.com/raw-anvil/raw-anvil.github.io">&lt;/&gt; Source</a></footer>
