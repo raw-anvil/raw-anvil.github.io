@@ -8,10 +8,11 @@
 <meta property="og:image" content="{{ site.url }}/assets/seoul-1350.webp">
 <link rel="icon" href="/assets/icon.png">
 <link rel="alternate" type="application/atom+xml" href="/feed.xml">
-<link rel="stylesheet" href="/assets/style.css?v=7">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/Galmuri11.woff2">
+<link rel="stylesheet" href="/assets/style.css?v=8">
 <body>
 <header>
-<div class="bar"><a class="brand" href="{{ ui.home }}"><svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><path fill="currentColor" d="M0 5h10l2-3h22l-3 7h-6l-4 5v3l6 5v3H7v-3l7-5v-3l-4-4H6z"/><path fill="#070911" d="M15 5h14l-1 2H14z"/></svg>raw-anvil</a><nav><a href="{{ ui.home }}" accesskey="1"{% if page.board %} aria-current="page"{% endif %}>{{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2"{% if page.about %} aria-current="page"{% endif %}>{{ ui.about }}</a><a href="https://github.com/raw-anvil">GitHub ↗</a><a href="/feed.xml">RSS</a></nav><div class="languages">{% for choice in site.data.ui %}{% assign code = choice[0] %}
+<div class="bar"><a class="brand" href="{{ ui.home }}"><svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><path fill="currentColor" d="M0 4h10V2h24v6h-4v2h-6v2h-2v8h4v2h2v4H6v-4h2v-2h5v-8h-3v-2H6V8H3V6H0z"/><path fill="#070911" d="M14 4h16v2H14z"/></svg>raw-anvil</a><nav><a href="{{ ui.home }}" accesskey="1"{% if page.board %} aria-current="page"{% endif %}>{{ ui.posts }}</a><a href="{{ ui.home }}about/" accesskey="2"{% if page.about %} aria-current="page"{% endif %}>{{ ui.about }}</a><a href="https://github.com/raw-anvil">GitHub ↗</a><a href="/feed.xml">RSS</a></nav><div class="languages">{% for choice in site.data.ui %}{% assign code = choice[0] %}
 {% assign target = nil %}
 {% if page.board %}{% assign target = choice[1].home %}
 {% elsif page.about %}{% assign target = choice[1].home | append: 'about/' %}
