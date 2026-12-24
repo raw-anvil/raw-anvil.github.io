@@ -1,0 +1,33 @@
+en:
+  home: /
+  posts: Posts
+  about: About
+  board: Dev Log
+  labels: [No., Topic, Title, Date]
+  empty: No posts yet.
+  search: Search
+  none: No matches.
+  hint: Enter a post number
+  error: Post not found.
+ja:
+  home: /ja/
+  posts: 記事一覧
+  about: 管理人
+  board: 開発日誌
+  labels: [番号, 分類, タイトル, 日付]
+  empty: まだ記事はありません。
+  search: 検索
+  none: 該当する記事はありません。
+  hint: 記事番号を入力
+  error: 記事が見つかりません。
+ko:
+  home: /ko/
+  posts: 글 목록
+  about: 운영자
+  board: 개발 일지
+  labels: [번호, 분류, 제목, 작성일]
+  empty: 아직 등록된 글이 없습니다.
+  search: 글 검색
+  none: 검색 결과가 없습니다.
+  hint: 글 번호를 입력하세요
+  error: 없는 글 번호입니다.

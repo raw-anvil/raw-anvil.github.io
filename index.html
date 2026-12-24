@@ -1,25 +1,5 @@
 ---
-layout: default
+layout: board
+board: true
+lang: en
 ---
-<section class="board">
-<div class="head"><h1>▤ 개발 일지 <small>({{ site.posts.size }})</small></h1><input type="search" aria-label="게시글 검색" placeholder="[/] 글 검색" autocomplete="off"></div>
-<div class="line labels"><span>번호</span><span>분류</span><span>제목</span><span>작성일</span></div>
-{% for post in site.posts %}
-<a class="line entry" href="{{ post.url }}"><span>{{ forloop.rindex | prepend: '00' | slice: -3,3 }}</span><b>{{ post.topic }}</b><span>{{ post.title }}{% if forloop.first %} <em>N</em>{% endif %}</span><span>{{ post.date | date: "%y.%m.%d" }}</span></a>
-{% endfor %}
-<p hidden id="empty">검색 결과가 없습니다.</p>
-</section>
-<div class="prompt"><b>guest@anvil:~$</b> <span id="hint">글 번호를 입력하세요</span><i></i></div>
-<script>
-const q=document.querySelector('input'), rows=[...document.querySelectorAll('.entry')],hint=document.querySelector('#hint')
-q.oninput=()=>{let count=0;for(const row of rows){row.hidden=!row.textContent.toLowerCase().includes(q.value.trim().toLowerCase());if(!row.hidden)count++}document.querySelector('#empty').hidden=count>0}
-let digits='',timer
-document.addEventListener('keydown',e=>{
- if(e.ctrlKey||e.altKey||e.metaKey)return
- if(e.key==='Escape'){q.value='';q.oninput();q.blur();reset()}
- if(e.target===q){if(e.key==='Enter')rows.find(r=>!r.hidden)?.click();return}
- if(/^[0-9]$/.test(e.key)){digits=(digits+e.key).slice(-3);hint.textContent=digits+' ↵';clearTimeout(timer);timer=setTimeout(reset,5000)}
- if(e.key==='Enter'&&digits){e.preventDefault();const row=rows[rows.length-Number(digits)];if(row)row.click();else{digits='';hint.textContent='없는 글 번호입니다.'}}
-})
-function reset(){digits='';hint.textContent='글 번호를 입력하세요'}
-</script>

@@ -1,9 +1,15 @@
-title: 모루의 심야 작업실
-description: 커머스 백엔드와 자동화, AI에 관한 모루의 개발 일지
+title: "Anvil's Midnight Workshop"
+description: Notes on e-commerce backends, automation, and AI.
+lang: en
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: en
 url: https://raw-anvil.github.io
 timezone: Asia/Seoul
 permalink: /log/:title/
-future: true
+future: false
 plugins:
   - jekyll-feed
 exclude: [README.md]

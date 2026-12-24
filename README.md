@@ -1,19 +1,20 @@
-# 모루의 심야 작업실
+# Midnight Workshop
 
-https://raw-anvil.github.io/ · GitHub Pages / Jekyll
+[English](https://raw-anvil.github.io/) · [日本語](https://raw-anvil.github.io/ja/) · [한국어](https://raw-anvil.github.io/ko/)
 
-새 글은 `_posts/YYYY-MM-DD-slug.md`에 아래 형식으로 작성하고 main에 푸시합니다. 목록, 번호, RSS가 자동 갱신됩니다. 글 주소에는 영문 slug를 사용하세요. 미래 날짜 글도 즉시 공개됩니다.
+Publish Markdown in `_posts/` on main. Use a unique filename for each language, e.g. `2026-12-24-order-queue-en.md`, `2026-12-24-order-queue-ja.md`, `2026-12-24-order-queue-ko.md`. Set lang to en, ja or ko. Keep the same translation_key for all versions of one article. Translate the title and body yourself. Each board lists only its own language. Article links appear for available translations.
 
 ```markdown
 ---
 layout: post
-title: "글 제목"
-date: 2026-12-24 21:00:00 +0900
+title: "Order queues"
+lang: en
+translation_key: order-queue
 topic: Backend
 ---
 
-본문
+Your article goes here.
 ```
 
-본문 스타일은 assets/style.css, 운영자 소개는 about.md에서 관리합니다.
-Galmuri11 by GitHub user quiple, SIL Open Font License 1.1 (assets/LICENSE.txt).
+GitHub Pages builds the site and the combined Atom feed automatically. Use a date no later than today in Seoul.
+Galmuri11 by quiple, SIL Open Font License 1.1 (assets/LICENSE.txt).
