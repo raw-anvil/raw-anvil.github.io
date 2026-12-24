@@ -14,9 +14,15 @@ layout: default
 <a data-topic="{{ slug | escape }}" class="line entry" href="{{ post.url }}"><span>{{ forloop.rindex | prepend: '00' | slice: -3,3 }}</span><b>{{ post.topic | default: post.category | escape }}</b><span>{{ post.title | escape }}{% if forloop.first %} <em>N</em>{% endif %}</span><span>{{ post.date | date: "%y.%m.%d" }}</span></a>
 {% endfor %}
 <div class="idle"{% if posts.size > 0 %} hidden{% endif %}>
-<svg viewBox="0 0 44 40" width="52" height="48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="bevel" aria-hidden="true">
-<path d="M6 16h24v11l-5 5H11l-5-5zM30 18h6l2 2v4l-3 3h-5M3 36h34"/>
-<path stroke="#fa78cf" d="M13 12V9l3-3V2m6 10V9l3-3V2"/><path d="M12 20v5l2 2"/></svg></div>
+<svg viewBox="0 0 32 26" width="72" height="59" shape-rendering="crispEdges" aria-hidden="true">
+<path fill="#8389d5" d="M10 7V4h2V1h1v4h-2v2zm6 0V5h2V2h1v4h-2v1z"/>
+<path fill="#55579e" d="M1 22h30v2H1zM5 24h21v1H5z"/>
+<path fill="#ffc071" d="M6 9h16v2h4v1h2v6h-2v2h-5v2H9v-1H7v-2H6z"/>
+<path fill="#0c0e33" d="M22 13h4v4h-4z"/>
+<path fill="#ffebbf" d="M6 9h16v2H6zM8 12h4v7H8zM2 22h15v1H2z"/>
+<path fill="#b06b68" d="M18 11h4v8h-2v2h-4v-2h2zM9 10h10v1H9z"/>
+<path fill="#ffe79b" d="M2 5h1v5H2zM0 7h5v1H0zM28 3h1v3h-1zM27 4h3v1h-3z"/>
+</svg></div>
 <p class="blank" id="empty" role="status"{% if posts.size > 0 %} hidden{% endif %}>{{ ui.empty }}</p>
 </section>
 {% if posts.size > 0 %}<div class="prompt"><span id="hint">{{ ui.hint }}</span></div>{% endif %}
