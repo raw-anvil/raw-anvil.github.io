@@ -1,4 +1,5 @@
 en:
+  toc: Contents
   author: Anvil
   locale: en_US
   subject: Product Engineer · E-commerce, automation & AI
@@ -21,6 +22,7 @@ en:
   city: Seoul, KR
   credits: 'Made with ♥ and <a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a>'
 ja:
+  toc: 目次
   author: アンビル
   locale: ja_JP
   subject: Product Engineer · EC・自動化・AI
@@ -43,6 +45,7 @@ ja:
   city: Seoul, KR
   credits: 'Made with ♥ and <a href="https://github.com/raw-anvil/raw-anvil.github.io">Markdown</a>'
 ko:
+  toc: 목차
   author: 모루
   locale: ko_KR
   subject: Product Engineer · 커머스·자동화·AI
