@@ -3,7 +3,7 @@ en:
   locale: en_US
   subject: Product Engineer · E-commerce, automation & AI
   bio: Anvil is a Product Engineer in e-commerce who automates repetitive work with scripts and AI agents.
-  intro: Notes on Spring Boot, product engineering in e-commerce, and workflow automation.
+  intro: Notes on productivity, automation, and what’s on my mind at work.
   home: /
   empty_topic: No posts in this category yet.
   title: Midnight Workshop
@@ -25,7 +25,7 @@ ja:
   locale: ja_JP
   subject: Product Engineer · EC・自動化・AI
   bio: EC分野で働くProduct Engineer、アンビルの自己紹介。スクリプトやAIエージェントで日々の手作業を減らしています。
-  intro: Spring BootやECのプロダクト開発、業務自動化の技術メモです。
+  intro: 生産性や自動化のこと、仕事をしながら感じたことを書いています。
   home: /ja/
   empty_topic: このカテゴリにはまだ記事がありません。
   title: アンビルの夜ふかし工房
@@ -47,7 +47,7 @@ ko:
   locale: ko_KR
   subject: Product Engineer · 커머스·자동화·AI
   bio: 커머스 분야에서 일하는 Product Engineer 모루입니다. 스크립트와 AI 에이전트로 반복 업무를 줄이고 결과를 검증하는 도구를 만듭니다.
-  intro: Spring Boot와 커머스 프로덕트 개발, 업무 자동화에 관한 기록입니다.
+  intro: 생산성과 자동화, 그리고 일하면서 느낀 점을 씁니다.
   home: /ko/
   empty_topic: 아직 이 주제의 글이 없어요.
   title: 모루의 심야 작업실
