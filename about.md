@@ -11,7 +11,7 @@ permalink: /about/
 
 I’m a Product Engineer working in e-commerce. I’m especially curious about the work that happens between systems.
 
-Say someone copies an order number from one screen to another every morning. I want to know where that number came from, who needs it, and why it takes a person to get it there.
+While building internal tools, I noticed that some sellers submitted prices through our promotion signup form. Others sent them over KakaoTalk or email, and our merchandisers typed them in. I sat down with colleagues several times to understand [why we did it both ways](/log/productivity-en/).
 
 Sometimes I write a script. Sometimes I put an AI agent to work and build a way to check the result. My favorite fix? Making the whole step disappear.
 
