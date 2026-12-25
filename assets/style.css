@@ -46,6 +46,9 @@ input{width:220px;min-width:0}
 .line{display:grid;grid-template-columns:8% 20% 1fr 100px;align-items:center;padding:17px 12px;border-bottom:1px solid var(--line);gap:4px;overflow-wrap:anywhere}
 .line span:last-child{text-align:right}
 .labels{border-top:1px solid var(--line);padding-block:12px;letter-spacing:1px;color:#c7c8f8;text-transform:uppercase}
+.entry>span:nth-child(3):has(.subtitle){text-wrap:balance}
+.entry .subtitle{display:block;text-wrap:balance;margin-top:4px;font:14px/1.55 Space,system-ui,sans-serif;color:var(--muted)}
+.entry>span:nth-child(3):has(.subtitle):lang(ko){word-break:keep-all}
 .entry:hover{background:#1b1d52}
 .entry b,article a,.back{color:var(--lamp);font-weight:500}
 .entry em{font:11px var(--mono);color:#ffad78}

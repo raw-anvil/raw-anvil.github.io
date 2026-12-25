@@ -19,6 +19,10 @@ Your article goes here.
 GitHub Pages builds the site and the combined Atom feed automatically. Use a date no later than today in Seoul.
 Galmuri11 by quiple, SIL Open Font License 1.1 (assets/LICENSE.txt).
 
+## Optional board subtitle
+
+Add `subtitle: "What happens when two orders arrive at once?"` below the title in a post’s front matter. Each translation can have its own plain-text subtitle. The board displays it below the title and includes it in search. Omit it or leave it blank for a title-only row. This field leaves the article heading and SEO description unchanged.
+
 ## Topics
 
 Add a free-form label such as `topic: Spring Boot` or `topic: 주문 처리` to a post. A single `category:` also works. Use the same label across translations to keep the filter selected when switching languages. Only published topics in the current language appear, most recently used first. The first five appear beside All. More reveals six at a time. Posts without a topic appear under All.

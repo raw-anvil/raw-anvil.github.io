@@ -12,7 +12,8 @@ layout: default
 <div class="line labels">{% for item in ui.labels %}<span>{{ item }}</span>{% endfor %}</div>
 {% for post in posts %}
 {% assign slug = post.topic | default: post.category | strip | downcase %}
-<a data-topic="{{ slug | escape }}" class="line entry" href="{{ post.url }}"><span>{{ forloop.rindex | prepend: '00' | slice: -3,3 }}</span><b>{{ post.topic | default: post.category | escape }}</b><span>{{ post.title | escape }}{% if forloop.first %} <em>N</em>{% endif %}</span><span>{{ post.date | date: "%y.%m.%d" }}</span></a>
+{% assign subtitle = post.subtitle | default: "" | strip %}
+<a data-topic="{{ slug | escape }}" class="line entry" href="{{ post.url }}"><span>{{ forloop.rindex | prepend: '00' | slice: -3,3 }}</span><b>{{ post.topic | default: post.category | escape }}</b><span>{{ post.title | escape }}{% if forloop.first %} <em>N</em>{% endif %}{% if subtitle != "" %} <small class="subtitle">{{ subtitle | escape }}</small>{% endif %}</span><span>{{ post.date | date: "%y.%m.%d" }}</span></a>
 {% endfor %}
 <div class="idle"{% if posts.size > 0 %} hidden{% endif %}>
 <svg viewBox="0 0 32 26" width="72" height="59" shape-rendering="crispEdges" aria-hidden="true">
